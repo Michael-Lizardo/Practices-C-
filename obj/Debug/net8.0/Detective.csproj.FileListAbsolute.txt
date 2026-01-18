@@ -1,0 +1,14 @@
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\bin\Debug\net8.0\Detective.exe
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\bin\Debug\net8.0\Detective.deps.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\bin\Debug\net8.0\Detective.runtimeconfig.json
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\bin\Debug\net8.0\Detective.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\bin\Debug\net8.0\Detective.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\Detective.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\Detective.AssemblyInfoInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\Detective.AssemblyInfo.cs
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\Detective.csproj.CoreCompileInputs.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\Detective.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\refint\Detective.dll
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\Detective.pdb
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\Detective.genruntimeconfig.cache
+C:\Users\Arialdys\OneDrive\Documentos\Proyectos\Detective\obj\Debug\net8.0\ref\Detective.dll
